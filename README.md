@@ -1,4 +1,4 @@
-# Custome# Customer Churn Analysis
+# Customer Customer Churn Analysis
 
 ## Project Overview
 This is an end-to-end Data Analytics project focused on analyzing customer churn in a telecommunications company. The project uses customer data to identify churn patterns, understand factors associated with customer attrition, and provide data-driven business recommendations to improve customer retention.
