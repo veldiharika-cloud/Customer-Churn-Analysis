@@ -65,3 +65,15 @@ This is an end-to-end Data Analytics project focused on analyzing customer churn
 ## Conclusion
 This project demonstrates the application of Excel, SQL Server, and Power BI in solving a real-world business analytics problem. The analysis identifies important customer segments associated with higher churn and provides recommendations that can help businesses improve customer retention and make informed decisions.r-Churn-Analysis
 End-to-end customer churn analysis using Excel, SQL Server, and Power BI.
+
+
+## Power BI Dashboard Preview
+
+### Page 1 – Customer Churn Analysis
+
+![Customer Churn Analysis Page 1](Customer_Churn_Analysis_Page1.png)
+
+### Page 2 – Customer Risk Analysis
+
+![Customer Risk Analysis Page 2](Customer_Churn_Analysis_Page2.png)
+
